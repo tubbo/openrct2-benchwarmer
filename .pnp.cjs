@@ -41,7 +41,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3"],\
           ["husky", "npm:9.1.7"],\
           ["jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.7.0"],\
-          ["lint-staged", "npm:17.6.2"],\
+          ["lint-staged", "npm:17.7.1"],\
           ["openrct2-benchwarmer", "workspace:."],\
           ["prettier", "npm:3.10.3"],\
           ["ts-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.3.4"],\
@@ -6123,13 +6123,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["lint-staged", [\
-      ["npm:17.6.2", {\
-        "packageLocation": "./.yarn/cache/lint-staged-npm-17.6.2-dba0ce117e-9a5831c458.zip/node_modules/lint-staged/",\
+      ["npm:17.7.1", {\
+        "packageLocation": "./.yarn/cache/lint-staged-npm-17.7.1-c6507f0b7f-a4bfb09642.zip/node_modules/lint-staged/",\
         "packageDependencies": [\
-          ["lint-staged", "npm:17.6.2"],\
+          ["lint-staged", "npm:17.7.1"],\
           ["picomatch", "npm:4.0.7"],\
           ["string-argv", "npm:0.4.0"],\
-          ["tinyexec", "npm:1.3.1"],\
+          ["tinyexec", "npm:1.6.0"],\
           ["yaml", "npm:2.9.1"]\
         ],\
         "linkType": "HARD"\
@@ -6709,7 +6709,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3"],\
           ["husky", "npm:9.1.7"],\
           ["jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.7.0"],\
-          ["lint-staged", "npm:17.6.2"],\
+          ["lint-staged", "npm:17.7.1"],\
           ["openrct2-benchwarmer", "workspace:."],\
           ["prettier", "npm:3.10.3"],\
           ["ts-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.3.4"],\
@@ -7838,6 +7838,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/tinyexec-npm-1.3.1-9e3ecae92e-c590369cb3.zip/node_modules/tinyexec/",\
         "packageDependencies": [\
           ["tinyexec", "npm:1.3.1"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:1.6.0", {\
+        "packageLocation": "./.yarn/cache/tinyexec-npm-1.6.0-aac19567e9-cd9b07f8a6.zip/node_modules/tinyexec/",\
+        "packageDependencies": [\
+          ["tinyexec", "npm:1.6.0"]\
         ],\
         "linkType": "HARD"\
       }]\
