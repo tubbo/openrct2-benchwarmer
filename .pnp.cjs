@@ -32,13 +32,13 @@ const RAW_RUNTIME_STATE =
           ["@jest/globals", "npm:29.7.0"],\
           ["@swc/core", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:1.16.32"],\
           ["@types/jest", "npm:29.5.14"],\
-          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
+          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
           ["cpy-cli", "npm:7.0.0"],\
           ["depcheck", "npm:1.4.7"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["eslint-config-prettier", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:10.2.0"],\
-          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3"],\
+          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.14"],\
           ["husky", "npm:9.1.7"],\
           ["jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.7.0"],\
           ["lint-staged", "npm:17.7.1"],\
@@ -1240,10 +1240,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:00e58a7c74839791bfcdffb3acbb64ff2e96247e7955a1fd35649ae786086717b130fe2e10f3b2dbf0866e6d00b2154b1bb07b51d31e2177c52e11fecd8f2484#npm:4.9.1", {\
-        "packageLocation": "./.yarn/__virtual__/@eslint-community-eslint-utils-virtual-96ae6b6a36/0/cache/@eslint-community-eslint-utils-npm-4.9.1-30ad3d49de-dc4ab5e3e3.zip/node_modules/@eslint-community/eslint-utils/",\
+      ["virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:4.7.0", {\
+        "packageLocation": "./.yarn/__virtual__/@eslint-community-eslint-utils-virtual-899994db93/0/cache/@eslint-community-eslint-utils-npm-4.7.0-47503bfa2a-c0f4f2bd73.zip/node_modules/@eslint-community/eslint-utils/",\
         "packageDependencies": [\
-          ["@eslint-community/eslint-utils", "virtual:00e58a7c74839791bfcdffb3acbb64ff2e96247e7955a1fd35649ae786086717b130fe2e10f3b2dbf0866e6d00b2154b1bb07b51d31e2177c52e11fecd8f2484#npm:4.9.1"],\
+          ["@eslint-community/eslint-utils", "virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:4.7.0"],\
           ["@types/eslint", null],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["eslint-visitor-keys", "npm:3.4.3"]\
@@ -1254,10 +1254,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:4.7.0", {\
-        "packageLocation": "./.yarn/__virtual__/@eslint-community-eslint-utils-virtual-9ad76ad206/0/cache/@eslint-community-eslint-utils-npm-4.7.0-47503bfa2a-c0f4f2bd73.zip/node_modules/@eslint-community/eslint-utils/",\
+      ["virtual:44a8b01564754f4b22f25c47e1c15f1cb5441f0b38c5267d7087ab7ea95b4cbe6d2d1f59f48ce062e38a157a7d2977537a5184a969e13134a5c838d853b8d62e#npm:4.9.1", {\
+        "packageLocation": "./.yarn/__virtual__/@eslint-community-eslint-utils-virtual-0ba2daf8af/0/cache/@eslint-community-eslint-utils-npm-4.9.1-30ad3d49de-dc4ab5e3e3.zip/node_modules/@eslint-community/eslint-utils/",\
         "packageDependencies": [\
-          ["@eslint-community/eslint-utils", "virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:4.7.0"],\
+          ["@eslint-community/eslint-utils", "virtual:44a8b01564754f4b22f25c47e1c15f1cb5441f0b38c5267d7087ab7ea95b4cbe6d2d1f59f48ce062e38a157a7d2977537a5184a969e13134a5c838d853b8d62e#npm:4.9.1"],\
           ["@types/eslint", null],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["eslint-visitor-keys", "npm:3.4.3"]\
@@ -2605,37 +2605,41 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@typescript-eslint/eslint-plugin", [\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-eslint-plugin-npm-8.77.0-7faee4be37-b7faa311c1.zip/node_modules/@typescript-eslint/eslint-plugin/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-eslint-plugin-npm-8.78.0-9cf5d313b5-7705317d6e.zip/node_modules/@typescript-eslint/eslint-plugin/",\
         "packageDependencies": [\
-          ["@typescript-eslint/eslint-plugin", "npm:8.77.0"]\
+          ["@typescript-eslint/eslint-plugin", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-eslint-plugin-virtual-6e37cc667f/0/cache/@typescript-eslint-eslint-plugin-npm-8.77.0-7faee4be37-b7faa311c1.zip/node_modules/@typescript-eslint/eslint-plugin/",\
+      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-eslint-plugin-virtual-9000db2d50/0/cache/@typescript-eslint-eslint-plugin-npm-8.78.0-9cf5d313b5-7705317d6e.zip/node_modules/@typescript-eslint/eslint-plugin/",\
         "packageDependencies": [\
           ["@eslint-community/regexpp", "npm:4.12.2"],\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
           ["@types/typescript-eslint__parser", null],\
-          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/scope-manager", "npm:8.77.0"],\
-          ["@typescript-eslint/type-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0"],\
-          ["@typescript-eslint/utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0"],\
-          ["@typescript-eslint/visitor-keys", "npm:8.77.0"],\
+          ["@types/typescript__native", null],\
+          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/scope-manager", "npm:8.78.0"],\
+          ["@typescript-eslint/type-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0"],\
+          ["@typescript-eslint/utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0"],\
+          ["@typescript-eslint/visitor-keys", "npm:8.78.0"],\
+          ["@typescript/native", null],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["ignore", "npm:7.0.5"],\
           ["natural-compare", "npm:1.4.0"],\
-          ["ts-api-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:2.5.0"],\
+          ["ts-api-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:2.5.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
           "@types/eslint",\
           "@types/typescript-eslint__parser",\
           "@types/typescript",\
+          "@types/typescript__native",\
           "@typescript-eslint/parser",\
+          "@typescript/native",\
           "eslint",\
           "typescript"\
         ],\
@@ -2643,24 +2647,24 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@typescript-eslint/parser", [\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-parser-npm-8.77.0-ec7de6e754-d9128baea6.zip/node_modules/@typescript-eslint/parser/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-parser-npm-8.78.0-87ceb87236-eb3ce4ded3.zip/node_modules/@typescript-eslint/parser/",\
         "packageDependencies": [\
-          ["@typescript-eslint/parser", "npm:8.77.0"]\
+          ["@typescript-eslint/parser", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-parser-virtual-caeca3f1fb/0/cache/@typescript-eslint-parser-npm-8.77.0-ec7de6e754-d9128baea6.zip/node_modules/@typescript-eslint/parser/",\
+      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-parser-virtual-69cece8b7b/0/cache/@typescript-eslint-parser-npm-8.78.0-87ceb87236-eb3ce4ded3.zip/node_modules/@typescript-eslint/parser/",\
         "packageDependencies": [\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
-          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/scope-manager", "npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/typescript-estree", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:8.77.0"],\
-          ["@typescript-eslint/visitor-keys", "npm:8.77.0"],\
-          ["debug", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3"],\
+          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/scope-manager", "npm:8.78.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/typescript-estree", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:8.78.0"],\
+          ["@typescript-eslint/visitor-keys", "npm:8.78.0"],\
+          ["debug", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
@@ -2681,19 +2685,19 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-project-service-npm-8.77.0-9cad4fd1f8-972e98dea2.zip/node_modules/@typescript-eslint/project-service/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-project-service-npm-8.78.0-2705513482-ed0c7ad9d2.zip/node_modules/@typescript-eslint/project-service/",\
         "packageDependencies": [\
-          ["@typescript-eslint/project-service", "npm:8.77.0"]\
+          ["@typescript-eslint/project-service", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-project-service-virtual-6f6d0a945b/0/cache/@typescript-eslint-project-service-npm-8.34.1-96e02739ba-9333a89062.zip/node_modules/@typescript-eslint/project-service/",\
+      ["virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-project-service-virtual-d4cf77a8ee/0/cache/@typescript-eslint-project-service-npm-8.34.1-96e02739ba-9333a89062.zip/node_modules/@typescript-eslint/project-service/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript-eslint/project-service", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1"],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1"],\
+          ["@typescript-eslint/project-service", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1"],\
           ["@typescript-eslint/types", "npm:8.34.1"],\
           ["debug", "virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
@@ -2704,14 +2708,14 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-project-service-virtual-983eb056da/0/cache/@typescript-eslint-project-service-npm-8.77.0-9cad4fd1f8-972e98dea2.zip/node_modules/@typescript-eslint/project-service/",\
+      ["virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-project-service-virtual-9349296342/0/cache/@typescript-eslint-project-service-npm-8.78.0-2705513482-ed0c7ad9d2.zip/node_modules/@typescript-eslint/project-service/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript-eslint/project-service", "virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0"],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["debug", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3"],\
+          ["@typescript-eslint/project-service", "virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:934929634270950949a9491a68a9aaa823dd3c1c50d67129b55dcf8910e6bc5fe0b75b054e60653397bbe752aa4ac3a96dbe35ddb72e9ea42fcedb9a21db4a5b#npm:8.79.0"],\
+          ["@typescript-eslint/types", "npm:8.79.0"],\
+          ["debug", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -2731,12 +2735,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-scope-manager-npm-8.77.0-277dd0aeb3-a9cd60e6e4.zip/node_modules/@typescript-eslint/scope-manager/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-scope-manager-npm-8.78.0-bd578bb53f-5883099d12.zip/node_modules/@typescript-eslint/scope-manager/",\
         "packageDependencies": [\
-          ["@typescript-eslint/scope-manager", "npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/visitor-keys", "npm:8.77.0"]\
+          ["@typescript-eslint/scope-manager", "npm:8.78.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/visitor-keys", "npm:8.78.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2749,18 +2753,25 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-tsconfig-utils-npm-8.77.0-9803c9ed8d-10fcc71362.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-tsconfig-utils-npm-8.78.0-d7c048ddfd-5e7d942365.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
         "packageDependencies": [\
-          ["@typescript-eslint/tsconfig-utils", "npm:8.77.0"]\
+          ["@typescript-eslint/tsconfig-utils", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-tsconfig-utils-virtual-9cba7539fa/0/cache/@typescript-eslint-tsconfig-utils-npm-8.34.1-6a326cb07f-8d1ead8b7c.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
+      ["npm:8.79.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-tsconfig-utils-npm-8.79.0-6d62971286-e9fefbe67a.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
+        "packageDependencies": [\
+          ["@typescript-eslint/tsconfig-utils", "npm:8.79.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-tsconfig-utils-virtual-dc9773232e/0/cache/@typescript-eslint-tsconfig-utils-npm-8.34.1-6a326cb07f-8d1ead8b7c.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -2769,11 +2780,24 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-tsconfig-utils-virtual-25f4799a2c/0/cache/@typescript-eslint-tsconfig-utils-npm-8.77.0-9803c9ed8d-10fcc71362.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
+      ["virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-tsconfig-utils-virtual-2de8caa8cf/0/cache/@typescript-eslint-tsconfig-utils-npm-8.78.0-d7c048ddfd-5e7d942365.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0"],\
+          ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
+        ],\
+        "packagePeers": [\
+          "@types/typescript",\
+          "typescript"\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["virtual:934929634270950949a9491a68a9aaa823dd3c1c50d67129b55dcf8910e6bc5fe0b75b054e60653397bbe752aa4ac3a96dbe35ddb72e9ea42fcedb9a21db4a5b#npm:8.79.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-tsconfig-utils-virtual-9d1a86e27e/0/cache/@typescript-eslint-tsconfig-utils-npm-8.79.0-6d62971286-e9fefbe67a.zip/node_modules/@typescript-eslint/tsconfig-utils/",\
+        "packageDependencies": [\
+          ["@types/typescript", null],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:934929634270950949a9491a68a9aaa823dd3c1c50d67129b55dcf8910e6bc5fe0b75b054e60653397bbe752aa4ac3a96dbe35ddb72e9ea42fcedb9a21db4a5b#npm:8.79.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -2784,25 +2808,25 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@typescript-eslint/type-utils", [\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-type-utils-npm-8.77.0-de4faf8fcf-661862d0b4.zip/node_modules/@typescript-eslint/type-utils/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-type-utils-npm-8.78.0-1f9ec1fc03-c3c16206a5.zip/node_modules/@typescript-eslint/type-utils/",\
         "packageDependencies": [\
-          ["@typescript-eslint/type-utils", "npm:8.77.0"]\
+          ["@typescript-eslint/type-utils", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-type-utils-virtual-fa0ed01d7b/0/cache/@typescript-eslint-type-utils-npm-8.77.0-de4faf8fcf-661862d0b4.zip/node_modules/@typescript-eslint/type-utils/",\
+      ["virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-type-utils-virtual-20dc44ec52/0/cache/@typescript-eslint-type-utils-npm-8.78.0-1f9ec1fc03-c3c16206a5.zip/node_modules/@typescript-eslint/type-utils/",\
         "packageDependencies": [\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
-          ["@typescript-eslint/type-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/typescript-estree", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:8.77.0"],\
-          ["@typescript-eslint/utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0"],\
-          ["debug", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3"],\
+          ["@typescript-eslint/type-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/typescript-estree", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:8.78.0"],\
+          ["@typescript-eslint/utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0"],\
+          ["debug", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
-          ["ts-api-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:2.5.0"],\
+          ["ts-api-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:2.5.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -2822,10 +2846,17 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-types-npm-8.77.0-76f4f3cf5a-244c9484cb.zip/node_modules/@typescript-eslint/types/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-types-npm-8.78.0-9ab7e93e46-d694cc9577.zip/node_modules/@typescript-eslint/types/",\
         "packageDependencies": [\
-          ["@typescript-eslint/types", "npm:8.77.0"]\
+          ["@typescript-eslint/types", "npm:8.78.0"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:8.79.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-types-npm-8.79.0-51cf4a9a92-b4bd2e7a34.zip/node_modules/@typescript-eslint/types/",\
+        "packageDependencies": [\
+          ["@typescript-eslint/types", "npm:8.79.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2838,28 +2869,28 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-typescript-estree-npm-8.77.0-73afe74b3b-977d7ee8d3.zip/node_modules/@typescript-eslint/typescript-estree/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-typescript-estree-npm-8.78.0-c1d9adbc81-96ef0884e1.zip/node_modules/@typescript-eslint/typescript-estree/",\
         "packageDependencies": [\
-          ["@typescript-eslint/typescript-estree", "npm:8.77.0"]\
+          ["@typescript-eslint/typescript-estree", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:8.34.1", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-typescript-estree-virtual-b7c02d6b47/0/cache/@typescript-eslint-typescript-estree-npm-8.34.1-622f7240fd-4ee7249db9.zip/node_modules/@typescript-eslint/typescript-estree/",\
+      ["virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:8.34.1", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-typescript-estree-virtual-53ee8ad63f/0/cache/@typescript-eslint-typescript-estree-npm-8.34.1-622f7240fd-4ee7249db9.zip/node_modules/@typescript-eslint/typescript-estree/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["@typescript-eslint/project-service", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1"],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:8.34.1"],\
+          ["@typescript-eslint/project-service", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:8.34.1"],\
           ["@typescript-eslint/types", "npm:8.34.1"],\
-          ["@typescript-eslint/typescript-estree", "virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:8.34.1"],\
+          ["@typescript-eslint/typescript-estree", "virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:8.34.1"],\
           ["@typescript-eslint/visitor-keys", "npm:8.34.1"],\
           ["debug", "virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4"],\
           ["fast-glob", "npm:3.3.2"],\
           ["is-glob", "npm:4.0.3"],\
           ["minimatch", "npm:9.0.4"],\
           ["semver", "npm:7.6.0"],\
-          ["ts-api-utils", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:2.1.0"],\
+          ["ts-api-utils", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:2.1.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -2868,23 +2899,23 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-typescript-estree-virtual-c26f02040a/0/cache/@typescript-eslint-typescript-estree-npm-8.77.0-73afe74b3b-977d7ee8d3.zip/node_modules/@typescript-eslint/typescript-estree/",\
+      ["virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-typescript-estree-virtual-65ea0613e8/0/cache/@typescript-eslint-typescript-estree-npm-8.78.0-c1d9adbc81-96ef0884e1.zip/node_modules/@typescript-eslint/typescript-estree/",\
         "packageDependencies": [\
           ["@types/tsrs", null],\
           ["@types/typescript", null],\
           ["@types/typescript__native", null],\
-          ["@typescript-eslint/project-service", "virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0"],\
-          ["@typescript-eslint/tsconfig-utils", "virtual:c26f02040a14c4342961df436a700ca23ec09ba9d3cf8692fd854784b41ebd194d5d2260e3ea72dd2189591e6d2d2906d8fe645b870c98f996e0b1308be879b0#npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/typescript-estree", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:8.77.0"],\
-          ["@typescript-eslint/visitor-keys", "npm:8.77.0"],\
+          ["@typescript-eslint/project-service", "virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0"],\
+          ["@typescript-eslint/tsconfig-utils", "virtual:65ea0613e84205581fe62284e8249dfff8379026df6cbe42ac9e25c67453cd359eab557421bf1056497d83d2dc10b59efb83da67366e36bc43e4d3c1575309d8#npm:8.78.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/typescript-estree", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:8.78.0"],\
+          ["@typescript-eslint/visitor-keys", "npm:8.78.0"],\
           ["@typescript/native", null],\
-          ["debug", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3"],\
+          ["debug", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3"],\
           ["minimatch", "npm:11.0.9"],\
           ["semver", "npm:7.7.3"],\
           ["tinyglobby", "npm:0.2.15"],\
-          ["ts-api-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:2.5.0"],\
+          ["ts-api-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:2.5.0"],\
           ["tsrs", null],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
@@ -2907,44 +2938,48 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-utils-npm-8.77.0-f84225db4d-0198f84497.zip/node_modules/@typescript-eslint/utils/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-utils-npm-8.78.0-b6c9ec5470-85235d0b23.zip/node_modules/@typescript-eslint/utils/",\
         "packageDependencies": [\
-          ["@typescript-eslint/utils", "npm:8.77.0"]\
+          ["@typescript-eslint/utils", "npm:8.78.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-utils-virtual-00e58a7c74/0/cache/@typescript-eslint-utils-npm-8.77.0-f84225db4d-0198f84497.zip/node_modules/@typescript-eslint/utils/",\
+      ["virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-utils-virtual-44a8b01564/0/cache/@typescript-eslint-utils-npm-8.78.0-b6c9ec5470-85235d0b23.zip/node_modules/@typescript-eslint/utils/",\
         "packageDependencies": [\
-          ["@eslint-community/eslint-utils", "virtual:00e58a7c74839791bfcdffb3acbb64ff2e96247e7955a1fd35649ae786086717b130fe2e10f3b2dbf0866e6d00b2154b1bb07b51d31e2177c52e11fecd8f2484#npm:4.9.1"],\
+          ["@eslint-community/eslint-utils", "virtual:44a8b01564754f4b22f25c47e1c15f1cb5441f0b38c5267d7087ab7ea95b4cbe6d2d1f59f48ce062e38a157a7d2977537a5184a969e13134a5c838d853b8d62e#npm:4.9.1"],\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
-          ["@typescript-eslint/scope-manager", "npm:8.77.0"],\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/typescript-estree", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:8.77.0"],\
-          ["@typescript-eslint/utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:8.77.0"],\
+          ["@types/typescript__native", null],\
+          ["@typescript-eslint/scope-manager", "npm:8.78.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/typescript-estree", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:8.78.0"],\
+          ["@typescript-eslint/utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:8.78.0"],\
+          ["@typescript/native", null],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
           "@types/eslint",\
           "@types/typescript",\
+          "@types/typescript__native",\
+          "@typescript/native",\
           "eslint",\
           "typescript"\
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:7d1a5d108942a50547277320b165d1d39c39f47e2366ef6f7d5d1861d988b879ed64a389c25b54ea9490e51e335a75a499fab7d53c0d18d5982877c5734ab313#npm:8.34.1", {\
-        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-utils-virtual-b52815c116/0/cache/@typescript-eslint-utils-npm-8.34.1-e8923747e2-e3085877f7.zip/node_modules/@typescript-eslint/utils/",\
+      ["virtual:f6094e2649c41dd875c7d19aedb7a44f3dfd217e0d94f2cf4dbd5d9dbdad8804708d4b731bceef503381dc760d59bf31b1d34ef4477c9c77c8ff39c9a1f6ee28#npm:8.34.1", {\
+        "packageLocation": "./.yarn/__virtual__/@typescript-eslint-utils-virtual-101533d0a6/0/cache/@typescript-eslint-utils-npm-8.34.1-e8923747e2-e3085877f7.zip/node_modules/@typescript-eslint/utils/",\
         "packageDependencies": [\
-          ["@eslint-community/eslint-utils", "virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:4.7.0"],\
+          ["@eslint-community/eslint-utils", "virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:4.7.0"],\
           ["@types/eslint", null],\
           ["@types/typescript", null],\
           ["@typescript-eslint/scope-manager", "npm:8.34.1"],\
           ["@typescript-eslint/types", "npm:8.34.1"],\
-          ["@typescript-eslint/typescript-estree", "virtual:b52815c1161f97b58d0dce78eea9b01796634bd5b5835876091cd5e91f191526a2fe46e6f94baaf880a9eaa454cdc7f7703feb5068504fbad494f3544f949d30#npm:8.34.1"],\
-          ["@typescript-eslint/utils", "virtual:7d1a5d108942a50547277320b165d1d39c39f47e2366ef6f7d5d1861d988b879ed64a389c25b54ea9490e51e335a75a499fab7d53c0d18d5982877c5734ab313#npm:8.34.1"],\
+          ["@typescript-eslint/typescript-estree", "virtual:101533d0a613e1ad20c8fd5ae44a29dc900a4dab957fcc72691d57ff08ef39180b7f2f3cc734e118d3a8ea1e4b60cca5ef5648c1faa9a14123f2160522bd3daa#npm:8.34.1"],\
+          ["@typescript-eslint/utils", "virtual:f6094e2649c41dd875c7d19aedb7a44f3dfd217e0d94f2cf4dbd5d9dbdad8804708d4b731bceef503381dc760d59bf31b1d34ef4477c9c77c8ff39c9a1f6ee28#npm:8.34.1"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
@@ -2967,11 +3002,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:8.77.0", {\
-        "packageLocation": "./.yarn/cache/@typescript-eslint-visitor-keys-npm-8.77.0-f1eeae2541-33281e1d62.zip/node_modules/@typescript-eslint/visitor-keys/",\
+      ["npm:8.78.0", {\
+        "packageLocation": "./.yarn/cache/@typescript-eslint-visitor-keys-npm-8.78.0-3790a1a131-ec1069d64b.zip/node_modules/@typescript-eslint/visitor-keys/",\
         "packageDependencies": [\
-          ["@typescript-eslint/types", "npm:8.77.0"],\
-          ["@typescript-eslint/visitor-keys", "npm:8.77.0"],\
+          ["@typescript-eslint/types", "npm:8.78.0"],\
+          ["@typescript-eslint/visitor-keys", "npm:8.78.0"],\
           ["eslint-visitor-keys", "npm:5.0.1"]\
         ],\
         "linkType": "HARD"\
@@ -3957,12 +3992,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4", {\
-        "packageLocation": "./.yarn/__virtual__/debug-virtual-1d970e8425/0/cache/debug-npm-4.3.4-4513954577-cedbec4529.zip/node_modules/debug/",\
+      ["virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3", {\
+        "packageLocation": "./.yarn/__virtual__/debug-virtual-55d77659e7/0/cache/debug-npm-4.4.3-0105c6123a-d79136ec6c.zip/node_modules/debug/",\
         "packageDependencies": [\
           ["@types/supports-color", null],\
-          ["debug", "virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4"],\
-          ["ms", "npm:2.1.2"],\
+          ["debug", "virtual:20dc44ec522a64d688ee492fd06a9ffffec6f8f0d25e77ed95f3e053b8af4f47545c026316f306a9e2cf95cdab9ff628e8388e161cab9f7d7846e2499a5ea21b#npm:4.4.3"],\
+          ["ms", "npm:2.1.3"],\
           ["supports-color", null]\
         ],\
         "packagePeers": [\
@@ -3971,12 +4006,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3", {\
-        "packageLocation": "./.yarn/__virtual__/debug-virtual-d917797004/0/cache/debug-npm-4.4.3-0105c6123a-d79136ec6c.zip/node_modules/debug/",\
+      ["virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4", {\
+        "packageLocation": "./.yarn/__virtual__/debug-virtual-1d970e8425/0/cache/debug-npm-4.3.4-4513954577-cedbec4529.zip/node_modules/debug/",\
         "packageDependencies": [\
           ["@types/supports-color", null],\
-          ["debug", "virtual:fa0ed01d7bb3e3dd0eb68c31dd3d9e9d1bae6ae9d85c6eec289aef036360230068c02e1ccd753b045626ac9ab1f05ce8de4f0fc846719c3d7c160c09b955961f#npm:4.4.3"],\
-          ["ms", "npm:2.1.3"],\
+          ["debug", "virtual:d9a5f00bfc11d56fd0d391c83d70ceade45ea6b20139b488c916c2225b2c904e8c8722786b03dfb6d06fef38f31a649a4fbdf210a93be455090758ff610f2afb#npm:4.3.4"],\
+          ["ms", "npm:2.1.2"],\
           ["supports-color", null]\
         ],\
         "packagePeers": [\
@@ -4349,24 +4384,24 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["eslint-plugin-jest", [\
-      ["npm:29.18.3", {\
-        "packageLocation": "./.yarn/cache/eslint-plugin-jest-npm-29.18.3-55dc73e1ae-dc5a921721.zip/node_modules/eslint-plugin-jest/",\
+      ["npm:29.18.14", {\
+        "packageLocation": "./.yarn/cache/eslint-plugin-jest-npm-29.18.14-4a7fb5afc4-af0d51e397.zip/node_modules/eslint-plugin-jest/",\
         "packageDependencies": [\
-          ["eslint-plugin-jest", "npm:29.18.3"]\
+          ["eslint-plugin-jest", "npm:29.18.14"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3", {\
-        "packageLocation": "./.yarn/__virtual__/eslint-plugin-jest-virtual-7d1a5d1089/0/cache/eslint-plugin-jest-npm-29.18.3-55dc73e1ae-dc5a921721.zip/node_modules/eslint-plugin-jest/",\
+      ["virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.14", {\
+        "packageLocation": "./.yarn/__virtual__/eslint-plugin-jest-virtual-f6094e2649/0/cache/eslint-plugin-jest-npm-29.18.14-4a7fb5afc4-af0d51e397.zip/node_modules/eslint-plugin-jest/",\
         "packageDependencies": [\
           ["@types/eslint", null],\
           ["@types/jest", "npm:29.5.14"],\
           ["@types/typescript", null],\
           ["@types/typescript-eslint__eslint-plugin", null],\
-          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/utils", "virtual:7d1a5d108942a50547277320b165d1d39c39f47e2366ef6f7d5d1861d988b879ed64a389c25b54ea9490e51e335a75a499fab7d53c0d18d5982877c5734ab313#npm:8.34.1"],\
+          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/utils", "virtual:f6094e2649c41dd875c7d19aedb7a44f3dfd217e0d94f2cf4dbd5d9dbdad8804708d4b731bceef503381dc760d59bf31b1d34ef4477c9c77c8ff39c9a1f6ee28#npm:8.34.1"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
-          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3"],\
+          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.14"],\
           ["jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.7.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
@@ -6700,13 +6735,13 @@ const RAW_RUNTIME_STATE =
           ["@jest/globals", "npm:29.7.0"],\
           ["@swc/core", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:1.16.32"],\
           ["@types/jest", "npm:29.5.14"],\
-          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
-          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.77.0"],\
+          ["@typescript-eslint/eslint-plugin", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
+          ["@typescript-eslint/parser", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:8.78.0"],\
           ["cpy-cli", "npm:7.0.0"],\
           ["depcheck", "npm:1.4.7"],\
           ["eslint", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:9.39.5"],\
           ["eslint-config-prettier", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:10.2.0"],\
-          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.3"],\
+          ["eslint-plugin-jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.18.14"],\
           ["husky", "npm:9.1.7"],\
           ["jest", "virtual:9f1563d71a9fca39b18d691437299ec7db628d6ef0f6f912e0b5252ae8086d81e7f2f36eeebaa9a2cc30f815d2878f3d1a85a6efa553739de8d87e56c6a9b30f#npm:29.7.0"],\
           ["lint-staged", "npm:17.7.1"],\
@@ -7930,11 +7965,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:2.5.0", {\
-        "packageLocation": "./.yarn/__virtual__/ts-api-utils-virtual-dafdbe6ca8/0/cache/ts-api-utils-npm-2.5.0-6bde2b2eb9-767849383c.zip/node_modules/ts-api-utils/",\
+      ["virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:2.1.0", {\
+        "packageLocation": "./.yarn/__virtual__/ts-api-utils-virtual-748005eeb1/0/cache/ts-api-utils-npm-2.1.0-2549dfd29f-9806a38ade.zip/node_modules/ts-api-utils/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["ts-api-utils", "virtual:6e37cc667fbc9bc1aeffb2ecbbe67ba17a29d39e401b11382886b0321a244ba064289dbffec1e46bbcfbc8039eba04c7d0cd60deba331cbffaa027397f08b6f7#npm:2.5.0"],\
+          ["ts-api-utils", "virtual:53ee8ad63f52f57c03475ae355ac3015857ce04b38e8daad290641b3048459abaa5263f2fda2282d16644387a1a3be58db34c73c9c0f6b3b9756626bb41bfa75#npm:2.1.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
@@ -7943,11 +7978,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:2.1.0", {\
-        "packageLocation": "./.yarn/__virtual__/ts-api-utils-virtual-86acc794cc/0/cache/ts-api-utils-npm-2.1.0-2549dfd29f-9806a38ade.zip/node_modules/ts-api-utils/",\
+      ["virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:2.5.0", {\
+        "packageLocation": "./.yarn/__virtual__/ts-api-utils-virtual-716cf7acd5/0/cache/ts-api-utils-npm-2.5.0-6bde2b2eb9-767849383c.zip/node_modules/ts-api-utils/",\
         "packageDependencies": [\
           ["@types/typescript", null],\
-          ["ts-api-utils", "virtual:b7c02d6b470cadbce06db705f565e161ac2ab59a3aa6e96f2e30ea85333d83fbd5bf2649cd5ca044e0b1c46ca8eb6e3f61f30da71eed5ac30d4366c52b285e10#npm:2.1.0"],\
+          ["ts-api-utils", "virtual:9000db2d50b22de5d7f7edc94d8f5147e787a1120e429af47f59f7756910282bbcfa245a7e8f80d712e258a6ad6535dfe98a9df0c29d3e6fa45a2ad8e2027be3#npm:2.5.0"],\
           ["typescript", "patch:typescript@npm%3A5.6.3#optional!builtin<compat/typescript>::version=5.6.3&hash=8c6c40"]\
         ],\
         "packagePeers": [\
